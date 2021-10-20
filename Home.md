@@ -8,4 +8,6 @@ Desde aquí podrás acceder a la diferentes parte que te llevarán a la document
 
 [Estructuras de Datos Desarrollados](https://github.com/Kendall2300/Proyecto2_IR_RC/wiki/Estructuras-de-datos-desarrolladas)
 
+[Algoritmos Desarrollados](https://github.com/Kendall2300/Proyecto2_IR_RC/wiki/Algoritmos-Desarrollados)
+
 [Problemas reportados dentro del juego](https://github.com/Kendall2300/Proyecto2_IR_RC/issues)
