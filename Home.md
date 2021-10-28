@@ -10,6 +10,8 @@ Desde aquí podrás acceder a la diferentes parte que te llevarán a la document
 
 [Algoritmos Desarrollados](https://github.com/Kendall2300/Proyecto2_IR_RC/wiki/Algoritmos-Desarrollados)
 
+[Bibliografía](https://github.com/Kendall2300/Proyecto2_IR_RC/wiki/Bibliograf%C3%ADa)
+
 [Problemas reportados dentro del juego](https://github.com/Kendall2300/Proyecto2_IR_RC/issues)
 
 [Dev Ops](https://dev.azure.com/Kendall2300/Proyecto2_Datos2)
