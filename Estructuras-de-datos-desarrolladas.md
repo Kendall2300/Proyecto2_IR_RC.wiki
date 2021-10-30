@@ -6,3 +6,5 @@ En este trabajo se utilizan listas para guardar la información de los grafos ge
 
 ## Grafos
 Para representar las ciudades y sus conecciones o carreteras entre sí se ha desarrollado un grafo, de esta forma los vértices corresponde a las ciudades y las aristas a los caminos que se pueden tomar para ir de una ciudad a otra.
+
+## Struct
