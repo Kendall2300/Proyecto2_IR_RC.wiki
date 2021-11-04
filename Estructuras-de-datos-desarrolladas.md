@@ -15,3 +15,6 @@ Para representar las ciudades y sus conecciones o carreteras entre sí se ha des
 
 ## Struct
 Se utilizó una estructura de datos para guardar métodos los cuales se encargan de agregar información de los pixeles de forma aleatoria,  evaluar el estado de los pixeles para analizar el fitness (que poseen los mismos), además de mutar los pixeles que poseen un fitness muy bajo.
+
+
+![Imagenes](https://media.discordapp.net/attachments/896807823734898739/905679661361664050/unknown.png?width=292&height=499)
