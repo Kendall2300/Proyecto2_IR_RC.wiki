@@ -8,3 +8,4 @@ En este trabajo se utilizan listas para guardar la información de los grafos ge
 Para representar las ciudades y sus conecciones o carreteras entre sí se ha desarrollado un grafo, de esta forma los vértices corresponde a las ciudades y las aristas a los caminos que se pueden tomar para ir de una ciudad a otra.
 
 ## Struct
+Se utilizó una estructura de datos para guardar métodos los cuales se encargan de agregar información de los pixeles de forma aleatoria,  evaluar el estado de los pixeles para analizar el fitness (que poseen los mismos), además de mutar los pixeles que poseen un fitness muy bajo.
